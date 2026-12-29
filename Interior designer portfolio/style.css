@@ -1,0 +1,1161 @@
+/* UNIVERSAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+    background-color: white;
+}
+
+
+/* NAVBAR */
+
+nav {
+
+    height: 70px;
+    width: 100%;
+
+    background-color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 7%;
+
+    position: relative;
+    z-index: 10;
+
+}
+
+.logo img {
+
+    width: 180px;
+    height: 65px;
+
+    object-fit: contain;
+
+}
+
+.hapc {
+
+    display: flex;
+    align-items: center;
+    gap: 35px;
+
+}
+
+.hapc a {
+
+    text-decoration: none;
+    color: black;
+
+    font-family: Quicksand;
+    font-size: 12px;
+    font-weight: 700;
+
+    position: relative;
+
+    transition: color 0.3s ease;
+
+}
+
+.hapc a:hover,
+.hapc a.active {
+
+    color: #c51e2b;
+
+}
+
+
+.start-btn {
+
+    background-color: black;
+    color: white !important;
+
+    border: 1px solid red;
+    border-radius: 25px;
+
+    padding: 10px 18px;
+
+    transition: all 0.3s ease;
+
+}
+
+.start-btn:hover {
+
+    background-color: #c51e2b;
+
+    transform: translateY(-3px);
+
+}
+
+
+/* HERO SECTION */
+
+.hero {
+
+    height: 680px;
+    width: 100%;
+
+    position: relative;
+    overflow: hidden;
+
+}
+
+.hero img {
+
+    height: 100%;
+    width: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+}
+
+.hero-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(0,0,0,0.65),
+        rgba(0,0,0,0.05)
+    );
+
+}
+
+.hero-info {
+
+    position: absolute;
+
+    top: 200px;
+    left: 7%;
+
+    color: white;
+
+}
+
+.hero-info h1 {
+
+    font-family: Gloock;
+    font-size: 65px;
+
+    line-height: 1;
+    letter-spacing: 8px;
+
+}
+
+.hero-info h5 {
+
+    font-family: Quicksand;
+    font-size: 12px;
+
+    margin-top: 15px;
+
+    font-weight: 400;
+
+}
+
+.hero-info h3 {
+
+    font-family: Quicksand;
+
+    color: #e32b3c;
+
+    font-size: 25px;
+
+    font-weight: 700;
+
+    margin-top: 25px;
+
+    line-height: 1.2;
+
+}
+
+.hero-info h6 {
+
+    font-family: Quicksand;
+
+    font-size: 11px;
+
+    margin-top: 25px;
+
+    font-weight: 400;
+
+}
+
+.scroll-text {
+
+    position: absolute;
+
+    bottom: 25px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color: white;
+
+    font-family: Quicksand;
+    font-size: 11px;
+
+}
+
+
+/* RED LINE */
+
+.red-line {
+
+    height: 5px;
+    width: 100%;
+
+    background-color: #c51e2b;
+
+}
+
+
+/* PORTFOLIO */
+
+.works {
+
+    width: 85%;
+
+    margin: 100px auto 70px;
+
+}
+
+.works-info h6 {
+
+    font-family: Quicksand;
+
+    font-size: 16px;
+
+    color: #c51e2b;
+
+}
+
+.works-info h2 {
+
+    font-family: Gloock;
+
+    color: black;
+
+    font-size: 40px;
+
+    font-weight: 400;
+
+    margin-top: 15px;
+
+}
+
+.works-info h4 {
+
+    font-family: Quicksand;
+
+    font-size: 15px;
+
+    margin-top: 10px;
+
+    font-weight: 400;
+
+    color: rgb(67,67,67);
+
+}
+
+
+/* PORTFOLIO IMAGES */
+
+.works-img {
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 30px;
+
+    margin-top: 35px;
+
+}
+
+.left-img {
+
+    width: 60%;
+
+}
+
+.left-img .image-box {
+
+    height: 500px;
+
+}
+
+.image-box {
+
+    overflow: hidden;
+
+}
+
+.image-box img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.6s ease;
+
+}
+
+.image-box:hover img {
+
+    transform: scale(1.05);
+
+}
+
+.right-img {
+
+    width: 40%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 30px;
+
+}
+
+.project .image-box {
+
+    height: 220px;
+
+}
+
+.left-img h3,
+.project h3 {
+
+    font-family: Quicksand;
+
+    font-size: 15px;
+
+    margin-top: 15px;
+
+}
+
+.left-img h4,
+.project h4 {
+
+    font-family: Quicksand;
+
+    font-size: 12px;
+
+    font-weight: 400;
+
+    margin-top: 8px;
+
+}
+
+.view-projects {
+
+    display: inline-block;
+
+    text-decoration: none;
+
+    color: #c51e2b;
+
+    font-family: Quicksand;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    margin-top: 30px;
+
+    transition: transform 0.3s ease;
+
+}
+
+.view-projects:hover {
+
+    transform: translateX(8px);
+
+}
+
+
+/* PHILOSOPHY */
+
+.philosophy {
+
+    width: 85%;
+
+    margin: 100px auto;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 50px;
+
+}
+
+.philo-info {
+
+    width: 50%;
+
+}
+
+.philo-info h6 {
+
+    font-family: Quicksand;
+
+    color: #c51e2b;
+
+    font-size: 15px;
+
+}
+
+.philo-info h2 {
+
+    font-family: Gloock;
+
+    font-size: 38px;
+
+    margin-top: 20px;
+
+}
+
+.philo-info p {
+
+    font-family: Quicksand;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    margin-top: 20px;
+
+    color: rgb(67,67,67);
+
+}
+
+
+/* STATISTICS */
+
+.stats {
+
+    width: 50%;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+}
+
+.stat-box {
+
+    text-align: center;
+
+    padding: 30px 10px;
+
+    border-bottom: 1px solid #ddd;
+    border-right: 1px solid #ddd;
+
+}
+
+.stat-box h1 {
+
+    font-family: Gloock;
+
+    font-size: 45px;
+
+    color: #c51e2b;
+
+    letter-spacing: 0;
+
+}
+
+.stat-box p {
+
+    font-family: Quicksand;
+
+    font-size: 11px;
+
+    margin-top: 10px;
+
+}
+
+
+/* CONTACT SECTION */
+
+.contact {
+
+    background-color: #080808;
+
+    color: white;
+
+    padding: 80px 7.5%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    gap: 50px;
+
+}
+
+.contact-info {
+
+    width: 45%;
+
+}
+
+.contact-info h1 {
+
+    font-family: Gloock;
+
+    font-size: 38px;
+
+    line-height: 1.2;
+
+    letter-spacing: 0;
+
+}
+
+.contact-info p {
+
+    font-family: Quicksand;
+
+    font-size: 13px;
+
+    margin-top: 15px;
+
+    color: #aaa;
+
+}
+
+.details {
+
+    margin-top: 35px;
+
+}
+
+.details h4 {
+
+    font-family: Quicksand;
+
+    font-size: 15px;
+
+    margin-top: 10px;
+
+}
+
+.details h6 {
+
+    font-family: Quicksand;
+
+    color: #aaa;
+
+    margin-top: 25px;
+
+    font-weight: 400;
+
+}
+
+
+/* CONTACT FORM */
+
+.contact-form {
+
+    width: 50%;
+
+}
+
+.input-row {
+
+    display: flex;
+
+    gap: 15px;
+
+}
+
+.contact-form input,
+.contact-form textarea {
+
+    background-color: #171717;
+
+    border: 1px solid #333;
+
+    color: white;
+
+    padding: 15px;
+
+    font-family: Quicksand;
+
+    outline: none;
+
+    transition: border 0.3s ease;
+
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+
+    border-color: #c51e2b;
+
+}
+
+.contact-form input {
+
+    width: 50%;
+
+}
+
+.contact-form textarea {
+
+    width: 100%;
+
+    height: 120px;
+
+    margin-top: 15px;
+
+    resize: vertical;
+
+}
+
+.contact-form button {
+
+    background-color: #c51e2b;
+
+    color: white;
+
+    border: none;
+
+    padding: 13px 25px;
+
+    margin-top: 15px;
+
+    font-family: Quicksand;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+}
+
+.contact-form button:hover {
+
+    background-color: white;
+
+    color: #c51e2b;
+
+    transform: translateY(-3px);
+
+}
+
+
+/* FOOTER */
+
+.footer {
+
+    background-color: #080808;
+
+    border-top: 1px solid #222;
+
+    padding: 25px 7.5%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.footer-logo img {
+
+    width: 140px;
+    height: 50px;
+
+    object-fit: contain;
+
+}
+
+.footer-info {
+
+    text-align: right;
+
+    color: #aaa;
+
+    font-family: Quicksand;
+
+    font-size: 11px;
+
+}
+
+.social-links {
+
+    margin-top: 10px;
+
+}
+
+.social-links a {
+
+    color: #aaa;
+
+    text-decoration: none;
+
+    margin-left: 15px;
+
+    transition: color 0.3s ease;
+
+}
+
+.social-links a:hover {
+
+    color: #c51e2b;
+
+}
+
+
+/* SCROLL REVEAL ANIMATION */
+
+.reveal {
+
+    opacity: 0;
+
+    transform: translateY(40px);
+
+    transition: opacity 0.8s ease, transform 0.8s ease;
+
+}
+
+.reveal.active {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+}
+
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 1024px) {
+
+    nav {
+
+        padding: 0 4%;
+
+    }
+
+    .logo img {
+
+        width: 140px;
+
+    }
+
+    .hapc {
+
+        gap: 20px;
+
+    }
+
+    .works,
+    .philosophy {
+
+        width: 90%;
+
+    }
+
+    .left-img .image-box {
+
+        height: 400px;
+
+    }
+
+    .project .image-box {
+
+        height: 180px;
+
+    }
+
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+
+    nav {
+
+        height: auto;
+
+        padding: 12px 15px;
+
+        flex-direction: column;
+
+        gap: 12px;
+
+    }
+
+    .logo img {
+
+        width: 140px;
+        height: 45px;
+
+    }
+
+    .hapc {
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 15px;
+
+    }
+
+    .hapc a {
+
+        font-size: 10px;
+
+    }
+
+    .start-btn {
+
+        padding: 7px 12px;
+
+    }
+
+
+    /* HERO */
+
+    .hero {
+
+        height: 550px;
+
+    }
+
+    .hero-info {
+
+        top: 150px;
+
+        left: 25px;
+
+        right: 15px;
+
+    }
+
+    .hero-info h1 {
+
+        font-size: 45px;
+
+        letter-spacing: 5px;
+
+    }
+
+    .hero-info h3 {
+
+        font-size: 21px;
+
+    }
+
+
+    /* PORTFOLIO */
+
+    .works {
+
+        width: 90%;
+
+        margin: 60px auto;
+
+    }
+
+    .works-info h2 {
+
+        font-size: 30px;
+
+    }
+
+    .works-img {
+
+        flex-direction: column;
+
+        gap: 35px;
+
+    }
+
+    .left-img,
+    .right-img {
+
+        width: 100%;
+
+    }
+
+    .left-img .image-box {
+
+        height: 300px;
+
+    }
+
+    .project .image-box {
+
+        height: 230px;
+
+    }
+
+
+    /* PHILOSOPHY */
+
+    .philosophy {
+
+        width: 90%;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        margin: 60px auto;
+
+        gap: 35px;
+
+    }
+
+    .philo-info,
+    .stats {
+
+        width: 100%;
+
+    }
+
+    .philo-info h2 {
+
+        font-size: 30px;
+
+    }
+
+    .stat-box h1 {
+
+        font-size: 35px;
+
+    }
+
+
+    /* CONTACT */
+
+    .contact {
+
+        flex-direction: column;
+
+        padding: 55px 7%;
+
+        gap: 40px;
+
+    }
+
+    .contact-info,
+    .contact-form {
+
+        width: 100%;
+
+    }
+
+    .contact-info h1 {
+
+        font-size: 30px;
+
+    }
+
+    .input-row {
+
+        flex-direction: column;
+
+    }
+
+    .contact-form input {
+
+        width: 100%;
+
+    }
+
+
+    /* FOOTER */
+
+    .footer {
+
+        flex-direction: column;
+
+        gap: 20px;
+
+        text-align: center;
+
+    }
+
+    .footer-info {
+
+        text-align: center;
+
+    }
+
+    .social-links a {
+
+        margin: 0 7px;
+
+    }
+
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+
+    .hapc {
+
+        gap: 10px;
+
+    }
+
+    .hero {
+
+        height: 480px;
+
+    }
+
+    .hero-info {
+
+        top: 120px;
+
+        left: 20px;
+
+    }
+
+    .hero-info h1 {
+
+        font-size: 38px;
+
+    }
+
+    .hero-info h5 {
+
+        font-size: 10px;
+
+    }
+
+    .hero-info h3 {
+
+        font-size: 19px;
+
+    }
+
+    .works-info h2 {
+
+        font-size: 27px;
+
+    }
+
+    .left-img .image-box {
+
+        height: 240px;
+
+    }
+
+    .project .image-box {
+
+        height: 190px;
+
+    }
+
+    .philo-info h2 {
+
+        font-size: 27px;
+
+    }
+
+    .stat-box {
+
+        padding: 20px 5px;
+
+    }
+
+    .stat-box h1 {
+
+        font-size: 30px;
+
+    }
+
+    .contact-info h1 {
+
+        font-size: 26px;
+
+    }
+
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        animation-duration: 0.01ms !important;
+
+        transition-duration: 0.01ms !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+}
+
+.contact-form input,
+.contact-form textarea {
+    background-color: #171717;
+    border: 1px solid #333;
+    color: white;
+    padding: 15px;
+    font-family: Quicksand;
+    outline: none;
+}
+
+.contact-form input {
+    width: 50%;
+}
+
+.contact-form textarea {
+    width: 100%;
+    height: 120px;
+    margin-top: 15px;
+    resize: vertical;
+}
+
+.contact-form button {
+    background-color: #c51e2b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 15px;
+    font-family: Quicksand;
+    font-weight: 600;
+    cursor: pointer;
+}

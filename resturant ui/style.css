@@ -1,0 +1,232 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+nav{
+    height: 70px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    color: white;
+}
+
+h1{
+    font-family: gloock;
+    font-weight: 300;
+    letter-spacing: 5px;
+}
+
+.dac{
+    font-family: Quicksand;
+    font-size: 15px;
+}
+
+.idac{
+    all: unset;
+    font-size: 12px;
+    padding: 0 10px 0 10px;
+
+}
+
+nav button{
+    all: unset;
+    border: 5px solid black;
+    color: white;
+    border-radius: 25px;
+    padding: 5px 10px 5px 10px;
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    font-weight: 200;
+    font-size: 13px;
+    font-family: Quicksand;
+}
+
+.hero{
+    height: 750px;
+    width: 100%;
+    position: relative;
+}
+
+.hero img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+.details{
+    height: 800px;
+    width: 100%;
+}
+
+.text-area{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 0 50px 0;
+}
+
+.text-area h2{
+    font-size: 40px;
+    font-weight: 200;
+    font-family: Gloock;
+    margin-bottom: 20px;
+}
+
+.text-area h5{
+    font-family: Quicksand;
+    font-weight: 300;
+    font-size: 20px;
+}
+
+
+.cards{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+/* .cards img{
+    height: 500px;
+    width: 500px;
+    border-radius: 25px;
+} */
+
+.card1{
+    height: 500px;
+    width: 500px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+
+.card1 img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.card1 h3{
+    position: absolute;
+    top: 30px;
+    color: white;
+    font-family: Quicksand;
+    font-weight: 200;
+
+}
+
+.card1 button{
+    all: unset;
+    position: absolute;
+    bottom: 20px;
+    border: 5px solid black;
+    color: white;
+    border-radius: 25px;
+    padding: 5px 25px 5px 25px;
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    font-weight: 200;
+    font-size: 13px;
+    font-family: Quicksand;
+}
+
+.card2{
+    height: 500px;
+    width: 500px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+
+.card2 img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.card2 h3{
+    position: absolute;
+    top: 30px;
+    color: white;
+    font-family: Quicksand;
+    font-weight: 200;
+
+}
+
+.card2 button{
+    all: unset;
+    position: absolute;
+    bottom: 20px;
+    border: 5px solid black;
+    color: white;
+    border-radius: 25px;
+    padding: 5px 25px 5px 25px;
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    font-weight: 200;
+    font-size: 13px;
+    font-family: Quicksand;
+}
+
+.place-details{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.place-details h3{
+    font-family: Quicksand;
+    font-weight: 200;
+    font-size: 18px;
+    color: #1b0e09;
+}
+
+.ending{
+    height: 200px;
+    width: 100%;
+    background-color:#1b0e09 ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.ending h2{
+    font-size: 180px;
+    font-family: Gloock;
+    font-weight: 300;
+    letter-spacing: 25px;
+
+    color: rgba(210, 185, 160, 0.3);
+
+    filter: blur(1.4px);
+}
+
